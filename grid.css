@@ -1,0 +1,354 @@
+/* Start general */
+body{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+:root{
+    --gray-text:#9FA3A7;
+    --sub-title:"Montserrat", sans-serif;;
+    --headings: "Arvo", serif;
+    --sub-p:"Open Sans", sans-serif;
+    --bg-gray:#F7F8F9;
+}
+p{
+    font-family: var(--sub-p);
+}
+div{
+    font-family: var(--sub-title);
+}
+h1,
+h2,
+h3,
+h4,
+h5,
+h6{
+    font-family: var(--headings);
+    font-weight: 300;
+}
+a{
+    color: #27B9C2;
+    text-decoration: none;
+}
+span{
+    font-size: 12px;
+    font-weight: 700;
+    font-family: var(--sub-title);
+}
+/* End general */
+
+.container {  
+    /* width: 90%;
+    margin: auto; */
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+    grid-template-rows: 1fr 1fr 1fr 0.5fr;
+    gap: 0px 0px;
+    grid-auto-flow: row;
+    grid-template-areas: 
+    "iphone iphone heading-1 heading-1"
+    "keyboard-img computer computer icloud"
+    "playstation best-choice best-choice icloud"
+    "twitter popular tv tv"; 
+}
+
+.iphone { 
+    grid-area: iphone;
+    padding: 2rem;
+    padding-bottom: 0;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    span, p{
+        color: var(--gray-text);
+    }
+}
+.iphone .text{
+    width: 40%;
+}
+.iphone img {
+    width: 40%;
+}
+
+.heading-1 { 
+    grid-area: heading-1;
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #F7F8F9;
+    span{
+        color: var(--gray-text);
+    }
+    h1{
+        max-width: 55%;
+    }
+    a{
+        text-decoration: underline;
+    }
+}
+
+
+.keyboard-img { 
+    color: #FFFBFB;
+    grid-area: keyboard-img; 
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    background-color: #F05638;
+    a{
+        color: #FFC80A;
+    }
+}
+.keyboard-img h3{
+    font-size: 22px;
+    font-weight: 700;
+    max-width: 50%;
+}
+.keyboard-img img{
+    width: 90%;
+}
+.computer { 
+    grid-area: computer;
+    padding: 2rem;
+    padding-bottom: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-around;
+}
+.computer .part-1{
+    width: 45%;
+    display: flex;
+    overflow: hidden;
+    flex-direction: column;
+    justify-content: end;
+
+}
+.computer .part-2{
+    width: 40%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    p{
+        color: var(--gray-text);
+    }
+}
+.computer .part-1 img {
+    width: 200%;
+    position: relative;
+    left: -126%;
+    /* bottom: 0; */
+}
+
+.icloud { 
+    color: #FFFBFB;
+    grid-area: icloud; 
+    padding: 2rem 2rem;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    overflow: hidden;
+    background-color: #8F76BC;
+}
+.icloud h2{
+    font-size: 22px;
+    font-weight: 700;
+}
+.icloud a{
+    color: #2C2C2C;
+    background-color: #FFC80A;
+    padding: 10px;
+    border-radius: 20px; 
+    text-align: center;
+    font-size: 12px;
+    font-weight: 700;
+}
+.icloud .part-1 i{
+    color: yellow;
+}
+.icloud .part-1 {
+    background-color: #8166B0;
+    border-radius: 50%;
+    width: 390px;
+    display: flex;
+    height: 390px;
+    flex-direction: column;
+    align-items: center;
+    justify-content: space-evenly;
+}
+div
+.icloud img{
+    width: 50%;
+}
+
+.playstation { 
+    grid-area: playstation;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    h3{
+        width: 50%;
+        text-align: center;
+    }
+ }
+ .playstation img{
+    width: 80%;
+    position: relative;
+    left: -2rem;
+ }
+
+.best-choice { 
+    grid-area: best-choice; 
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    background-image: url(images/demo04.png);
+    background-position: 50% 100%;
+    text-align: center;
+    background-size: 80%;
+    background-repeat: no-repeat;
+    background-color: #93B6B7;
+    position: relative;
+    
+}
+.best-choice h3{
+    max-width: 17rem;
+    margin: auto;
+    padding: 3rem 0;
+    font-size: 22px;
+    font-weight: 700;
+    color: #FFFBFB;
+}
+.best-choice img{
+    width: 85%;
+
+}
+.best-choice span{
+    position: absolute;
+    left: 30px;
+    top: 20px;
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 5px;
+    background-color: #fa684f;
+    font-size: 8px;
+    line-height: 20px;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+.twitter { 
+    grid-area: twitter;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    flex-direction: column;
+    background-color:#38D5F4;
+    overflow: hidden;
+}
+.twitter div{
+    background-color: #35CFED;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    border-radius: 50%;
+    width: 240px;
+    height: 240px;
+    max-width: 12rem;
+
+}
+.twitter img{
+    width: 25%;
+}
+.popular { 
+    grid-area: popular; 
+    display: flex;
+    text-align: center;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+h3{
+    max-width: 11rem;
+}
+}
+.popular span{
+    /* position: absolute;
+    left: 30px;
+    top: 20px;*/
+    padding-right: 10px;
+    padding-left: 10px;
+    border-radius: 5px; 
+    background-color: #7BC424;
+    font-size: 8px;
+    /* line-height: 20px; */
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.tv { 
+    grid-area: tv; 
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #2C2C2C;
+    overflow: hidden;
+    
+}
+.tv h3{
+    width: 12rem;
+    font-size: 22px;
+    font-weight: 400;
+    color: #FFFBFB;
+}
+.tv img{
+    width: 40%;
+}
+
+/* Start Media section */
+@media (max-width: 991.98px)  {
+    .container{
+        grid-template-columns: 0.5fr 0.5fr;
+        grid-template-rows: 1fr 1fr 1fr 1fr 1fr 1fr 0.5fr 0.75fr;
+        grid-template-areas: 
+    "heading-1 heading-1 "
+    "iphone iphone "
+    "keyboard-img playstation "
+    "computer computer"
+    " twitter  icloud"
+    "best-choice icloud "
+    "popular popular"
+    " tv tv"; 
+    }
+}
+
+@media (max-width: 475.98px) { 
+    .container{
+        .computer > div{
+            width: 100%;
+        }
+        grid-template-columns: auto;
+        grid-template-rows: 0.5fr 0.75fr repeat(2, 0.5fr) 0.75fr 0.25fr 0.5fr 1fr 0.25fr 0.5fr;
+        grid-template-areas: 
+            "heading-1"
+            "iphone"
+            "keyboard-img"
+            "playstation"
+            "computer"
+            " twitter" 
+            "best-choice"
+            " icloud"
+            "popular"
+            " tv"; 
+    }
+
+}
+
+/* End Media section */
